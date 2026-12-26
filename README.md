@@ -28,6 +28,6 @@ Built and maintained by **Rishab Kumar**, final-year BCA student at CIMAGE Profe
 
 ## Related projects
 
-- [DSA in Java](https://github.com/ezrishab/dsa-in-java) — coding practice with explanations
-- [Campus Library System](https://github.com/ezrishab/campus-library-system) — Java + PostgreSQL project
-- [StreamFlix](https://github.com/ezrishab/streamflix-flutter) — Flutter streaming app UI
+- [DSA in Java](https://github.com/ezrishab/DSA-in-Java) — coding practice with explanations
+- [Campus Library System](https://github.com/ezrishab/Campus-Library-System) — Java + PostgreSQL project
+- [StreamFlix](https://github.com/ezrishab/StreamFlix-Flutter) — Flutter streaming app UI
