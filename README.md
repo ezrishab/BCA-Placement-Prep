@@ -2,6 +2,8 @@
 
 Structured placement-preparation notes for BCA/BTech students — core computer science revision, SQL practice and interview questions, organised topic by topic.
 
+Live: https://ezrishab.github.io/BCA-Placement-Prep/
+
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
@@ -9,12 +11,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - Operating Systems notes: processes, threads, scheduling, deadlock and memory management
 - OOP in Java notes: four pillars with interview questions
 - SQL practice queries with expected output thinking
+- Computer Networks notes: OSI model, TCP vs UDP, HTTP, DNS and interview questions
 - 30-day revision plan for placement season
 - Interview-questions section in every topic note
 
 ## Tech stack
 - Markdown notes (readable directly on GitHub)
-- Topics: DBMS, Operating Systems, OOP in Java, SQL
+- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks
 
 ## How to use
 1. Open one topic note per day from the `notes/` folder.
@@ -35,10 +38,11 @@ notes/
   operating-systems.md  Operating Systems interview notes
   oop-java.md           OOP in Java interview notes
   sql-practice.md       SQL practice queries
+  computer-networks.md  Computer Networks interview notes
 ```
 
 ## Future scope
-- Computer Networks and System Design basics notes
+- System Design basics notes
 - Aptitude and reasoning practice set
 - HR interview question bank with sample answers
 
