@@ -1,33 +1,55 @@
 # BCA Placement Prep
 
-A structured placement-preparation repository for BCA and BTech students — core computer science notes, SQL practice and interview revision, organised topic by topic.
+Structured placement-preparation notes for BCA/BTech students — core computer science revision, SQL practice and interview questions, organised topic by topic.
 
-Built and maintained by **Rishab Kumar**, final-year BCA student at CIMAGE Professional College, Patna.
+By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
-## What's inside
+## Features
+- DBMS interview notes: keys, normalization, ACID, joins and indexing
+- Operating Systems notes: processes, threads, scheduling, deadlock and memory management
+- OOP in Java notes: four pillars with interview questions
+- SQL practice queries with expected output thinking
+- 30-day revision plan for placement season
+- Interview-questions section in every topic note
 
-| Topic | Notes |
-|---|---|
-| DBMS | [notes/dbms.md](notes/dbms.md) |
-| Operating Systems | [notes/operating-systems.md](notes/operating-systems.md) |
-| OOP in Java | [notes/oop-java.md](notes/oop-java.md) |
-| SQL Practice | [notes/sql-practice.md](notes/sql-practice.md) |
+## Tech stack
+- Markdown notes (readable directly on GitHub)
+- Topics: DBMS, Operating Systems, OOP in Java, SQL
+
+## How to use
+1. Open one topic note per day from the `notes/` folder.
+2. Write the example queries/programs yourself instead of only reading.
+3. Revise the "Interview questions" section out loud, like a real interview.
+4. Follow the 30-day plan below in the last month before placements.
 
 ## 30-day revision plan
-
 - **Week 1:** DSA basics (arrays, strings, searching, sorting) + DBMS
 - **Week 2:** OOP in Java + SQL queries daily
 - **Week 3:** Operating systems + computer networks basics
 - **Week 4:** Mock interviews, resume projects revision, aptitude practice
 
-## How to use
+## Project structure
+```
+notes/
+  dbms.md               DBMS interview notes
+  operating-systems.md  Operating Systems interview notes
+  oop-java.md           OOP in Java interview notes
+  sql-practice.md       SQL practice queries
+```
 
-1. Read one topic note per day.
-2. Write the example queries/programs yourself instead of only reading.
-3. Revise the "Interview questions" section out loud, like a real interview.
+## Future scope
+- Computer Networks and System Design basics notes
+- Aptitude and reasoning practice set
+- HR interview question bank with sample answers
 
 ## Related projects
-
 - [DSA in Java](https://github.com/ezrishab/DSA-in-Java) — coding practice with explanations
 - [Campus Library System](https://github.com/ezrishab/Campus-Library-System) — Java + PostgreSQL project
 - [StreamFlix](https://github.com/ezrishab/StreamFlix-Flutter) — Flutter streaming app UI
+
+## Author
+
+**Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to internships and entry-level IT roles.
+
+- GitHub: https://github.com/ezrishab
+- LinkedIn: https://www.linkedin.com/in/ezrishab/
