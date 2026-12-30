@@ -12,12 +12,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - OOP in Java notes: four pillars with interview questions
 - SQL practice queries with expected output thinking
 - Computer Networks notes: OSI model, TCP vs UDP, HTTP, DNS and interview questions
+- System Design basics notes: scaling, caching, load balancing, CAP theorem and how to answer design questions
 - 30-day revision plan for placement season
 - Interview-questions section in every topic note
 
 ## Tech stack
 - Markdown notes (readable directly on GitHub)
-- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks
+- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics
 
 ## How to use
 1. Open one topic note per day from the `notes/` folder.
@@ -39,10 +40,10 @@ notes/
   oop-java.md           OOP in Java interview notes
   sql-practice.md       SQL practice queries
   computer-networks.md  Computer Networks interview notes
+  system-design-basics.md  System Design basics interview notes
 ```
 
 ## Future scope
-- System Design basics notes
 - Aptitude and reasoning practice set
 - HR interview question bank with sample answers
 
