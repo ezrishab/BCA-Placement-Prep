@@ -13,12 +13,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - SQL practice queries with expected output thinking
 - Computer Networks notes: OSI model, TCP vs UDP, HTTP, DNS and interview questions
 - System Design basics notes: scaling, caching, load balancing, CAP theorem and how to answer design questions
+- HR interview question bank: honest sample-answer frameworks for final-year students, with do/don't tips
 - 30-day revision plan for placement season
 - Interview-questions section in every topic note
 
 ## Tech stack
 - Markdown notes (readable directly on GitHub)
-- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics
+- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation
 
 ## How to use
 1. Open one topic note per day from the `notes/` folder.
@@ -41,11 +42,11 @@ notes/
   sql-practice.md       SQL practice queries
   computer-networks.md  Computer Networks interview notes
   system-design-basics.md  System Design basics interview notes
+  hr-interview-questions.md  HR interview question bank
 ```
 
 ## Future scope
 - Aptitude and reasoning practice set
-- HR interview question bank with sample answers
 
 ## Related projects
 - [DSA in Java](https://github.com/ezrishab/DSA-in-Java) — coding practice with explanations
@@ -54,7 +55,10 @@ notes/
 
 ## Author
 
-**Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to internships and entry-level IT roles.
+**Rishab Kumar (ezrishab)** — final-year BCA student at CIMAGE Professional College, Patna, Bihar (2024–2027), building with Flutter, Java, React and Python. Open to internships and entry-level IT roles.
 
 - GitHub: https://github.com/ezrishab
 - LinkedIn: https://www.linkedin.com/in/ezrishab/
+- Instagram: https://www.instagram.com/ezrishab/
+- Portfolio: https://ezrishab.github.io/
+- Google Developer: https://g.dev/ezrishab
