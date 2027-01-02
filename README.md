@@ -15,12 +15,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - System Design basics notes: scaling, caching, load balancing, CAP theorem and how to answer design questions
 - HR interview question bank: honest sample-answer frameworks for final-year students, with do/don't tips
 - Aptitude and reasoning practice set: 12 timed questions with shortcut solutions (percentages, ratios, time-speed-work, series)
+- Verbal ability practice set: 15 questions with grammar rules, synonyms/antonyms, para-jumbles and reading-comprehension tips
 - 30-day revision plan for placement season
 - Interview-questions section in every topic note
 
 ## Tech stack
 - Markdown notes (readable directly on GitHub)
-- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation, aptitude and reasoning
+- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation, aptitude and reasoning, verbal ability
 
 ## How to use
 1. Open one topic note per day from the `notes/` folder.
@@ -45,10 +46,11 @@ notes/
   system-design-basics.md  System Design basics interview notes
   hr-interview-questions.md  HR interview question bank
   aptitude-practice.md       Aptitude and reasoning practice set
+  verbal-ability.md          Verbal ability practice set
 ```
 
 ## Future scope
-- Verbal ability practice set
+- Company-wise mock test sets (TCS/Infosys pattern)
 
 ## Related projects
 - [DSA in Java](https://github.com/ezrishab/DSA-in-Java) — coding practice with explanations
