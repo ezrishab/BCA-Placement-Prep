@@ -14,12 +14,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - Computer Networks notes: OSI model, TCP vs UDP, HTTP, DNS and interview questions
 - System Design basics notes: scaling, caching, load balancing, CAP theorem and how to answer design questions
 - HR interview question bank: honest sample-answer frameworks for final-year students, with do/don't tips
+- Aptitude and reasoning practice set: 12 timed questions with shortcut solutions (percentages, ratios, time-speed-work, series)
 - 30-day revision plan for placement season
 - Interview-questions section in every topic note
 
 ## Tech stack
 - Markdown notes (readable directly on GitHub)
-- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation
+- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation, aptitude and reasoning
 
 ## How to use
 1. Open one topic note per day from the `notes/` folder.
@@ -43,10 +44,11 @@ notes/
   computer-networks.md  Computer Networks interview notes
   system-design-basics.md  System Design basics interview notes
   hr-interview-questions.md  HR interview question bank
+  aptitude-practice.md       Aptitude and reasoning practice set
 ```
 
 ## Future scope
-- Aptitude and reasoning practice set
+- Verbal ability practice set
 
 ## Related projects
 - [DSA in Java](https://github.com/ezrishab/DSA-in-Java) — coding practice with explanations
