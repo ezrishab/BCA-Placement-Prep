@@ -17,12 +17,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - Aptitude and reasoning practice set: 12 timed questions with shortcut solutions (percentages, ratios, time-speed-work, series)
 - Verbal ability practice set: 15 questions with grammar rules, synonyms/antonyms, para-jumbles and reading-comprehension tips
 - Python interview notes: mutability, list/tuple/set/dict, OOP, exceptions and common interview questions
+- Java interview notes: JVM/JDK, strings, collections, exceptions, multithreading and common interview questions
 - 30-day revision plan for placement season
 - Interview-questions section in every topic note
 
 ## Tech stack
 - Markdown notes (readable directly on GitHub)
-- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation, aptitude and reasoning, verbal ability, Python
+- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation, aptitude and reasoning, verbal ability, Python, Java
 
 ## How to use
 1. Open one topic note per day from the `notes/` folder.
@@ -49,6 +50,7 @@ notes/
   aptitude-practice.md       Aptitude and reasoning practice set
   verbal-ability.md          Verbal ability practice set
   python-interview.md       Python interview notes
+  java-interview.md         Java interview notes
 ```
 
 ## Future scope
