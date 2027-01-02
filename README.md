@@ -19,12 +19,13 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - Python interview notes: mutability, list/tuple/set/dict, OOP, exceptions and common interview questions
 - Java interview notes: JVM/JDK, strings, collections, exceptions, multithreading and common interview questions
 - React interview notes: components, props vs state, hooks, virtual DOM and common interview questions
+- Flutter interview notes: widgets, state management with Riverpod, navigation, APIs and common interview questions
 - 30-day revision plan for placement season
 - Interview-questions section in every topic note
 
 ## Tech stack
 - Markdown notes (readable directly on GitHub)
-- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation, aptitude and reasoning, verbal ability, Python, Java, React
+- Topics: DBMS, Operating Systems, OOP in Java, SQL, Computer Networks, System Design basics, HR interview preparation, aptitude and reasoning, verbal ability, Python, Java, React, Flutter
 
 ## How to use
 1. Open one topic note per day from the `notes/` folder.
@@ -53,6 +54,7 @@ notes/
   python-interview.md       Python interview notes
   java-interview.md         Java interview notes
   react-interview.md        React interview notes
+  flutter-interview.md      Flutter interview notes
 ```
 
 ## Future scope
